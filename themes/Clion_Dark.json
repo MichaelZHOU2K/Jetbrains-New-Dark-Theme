@@ -12,33 +12,19 @@
     "editor.findMatchBorder": "#9DA0A8"
   },
   "semanticTokenColors": {
-    "comment": "#7a7e85",
-    "comment.documentation": {
-      "foreground": "#5f826b",
-      "italic": true
-    },
-    "keyword": "#cf8e6d",
-    "operator": "#bcbec4",
-    "string": "#6aab73",
-    "number": "#2aacb8",
-    "regexp": "#42c3d4",
-    "namespace": "#bcbec4",
-    "type": "#bcbec4",
-    "class": "#bcbec4",
-    "interface": "#bcbec4",
+    "function.builtin:python": "#8888C6",
+    "*.decorator:python": "#debc7b",
+    "selfParameter:python": "#94558D",
+    "parameter:python": "#B189F5",
+    "magicFunction:python": "#B200B2",
+    "function.declaration:python": "#debc7b",
+    "method:python": "#debc7b",
     "type:cpp": "#b9bcd1",
     "class:cpp": "#b5b6e3",
     "struct:cpp": "#b5b6e3",
     "enum:cpp": "#b5b6e3",
     "class.constructorOrDestructor.declaration:cpp": "#56a8f5",
     "class.constructorOrDestructor.definition:cpp": "#56a8f5",
-    "typeParameter": "#16baac",
-    "function": "#bcbec4",
-    "function.declaration": "#56a8f5",
-    "function.static": {
-      "foreground": "#57aaf7",
-      "italic": true
-    },
     "function:cpp": "#bcbec4",
     "function.defaultLibrary:cpp": "#bcbec4",
     "function.static:cpp": {
@@ -49,12 +35,6 @@
     "function.definition:cpp": "#56a8f5",
     "function.declaration.defaultLibrary:cpp": "#56a8f5",
     "function.definition.defaultLibrary:cpp": "#56a8f5",
-    "method": "#57aaf7",
-    "method.declaration": "#57aaf7",
-    "method.static": {
-      "foreground": "#57aaf7",
-      "italic": true
-    },
     "method:cpp": "#bcbec4",
     "method.static:cpp": {
       "foreground": "#bcbec4",
@@ -64,98 +44,441 @@
     "method.definition:cpp": "#56a8f5",
     "method.static.declaration:cpp": "#56a8f5",
     "method.static.definition:cpp": "#56a8f5",
-    "variable": "#bcbec4",
     "variable:cpp": {
       "foreground": "#bcbec4",
       "underline": false
-    },
-    "variable.readonly": {
-      "foreground": "#c77dbb",
-      "italic": true
     },
     "variable.readonly.functionScope:cpp": {
       "foreground": "#bcbec4",
       "italic": false
     },
-    "variable.modification": {
-      "foreground": "#bcbec4",
-      "underline": true
-    },
     "variable.modification:cpp": {
       "foreground": "#bcbec4",
       "underline": false
-    },
-    "variable.mutable:kotlin": {
-      "foreground": "#bcbec4",
-      "underline": true
-    },
-    "variable.static": {
-      "foreground": "#c77dbb",
-      "italic": true
     },
     "variable.static.classScope:cpp": {
       "foreground": "#9373a5",
       "italic": false
     },
-    "property": "#c77dbb",
     "property:cpp": "#9373a5",
-    "parameter": "#bcbec4",
     "parameter:cpp": {
       "foreground": "#bcbec4",
       "underline": false
-    },
-    "parameter.modification": {
-      "foreground": "#bcbec4",
-      "underline": true
     },
     "parameter.modification:cpp": {
       "foreground": "#bcbec4",
       "underline": false
     },
-    "enumMember": {
+    "macro:cpp": "#908b25",
+    "comment:cpp": "#7a7e85",
+    "comment.documentation:cpp": {
+      "foreground": "#5f826b",
+      "italic": true
+    },
+    "keyword:cpp": "#cf8e6d",
+    "operator:cpp": "#bcbec4",
+    "string:cpp": "#6aab73",
+    "number:cpp": "#2aacb8",
+    "regexp:cpp": "#42c3d4",
+    "namespace:cpp": "#bcbec4",
+    "interface:cpp": "#bcbec4",
+    "typeParameter:cpp": "#16baac",
+    "variable.readonly:cpp": {
       "foreground": "#c77dbb",
       "italic": true
     },
-    "macro": "#b3ae60",
-    "macro:cpp": "#908b25",
-    "decorator": "#b3ae60",
-    "label": "#32b8af",
-    "function:rust": "#56a8f5",
-    "method:rust": "#56a8f5",
-    "method.declaration:rust": {
-      "foreground": "#56a8f5",
+    "variable.static:cpp": {
+      "foreground": "#c77dbb",
       "italic": true
     },
-    "variable.readonly:javascript": {
-      "foreground": "#c77dba",
+    "enumMember:cpp": {
+      "foreground": "#c77dbb",
       "italic": true
     },
-    "variable.readonly:typescript": {
-      "foreground": "#c77dba",
-      "italic": true
-    },
-    "label:kotlin": "#32b8af",
-    "parameter:kotlin": "#56c1d6"
+    "decorator:cpp": "#b3ae60",
+    "label:cpp": "#32b8af"
   },
   "tokenColors": [
     {
-      "scope": ["invalid", "invalid.illegal", "invalid.deprecated"],
+      "scope": [
+        "storage.type.enum",
+        "storage.type.enum.enum-key.class.cpp"
+      ],
+      "settings": {
+        "foreground": "#CF8E6D"
+      }
+    },
+    {
+      "scope": [
+        "support.function.cmake",
+        "entity.name.function.cmake"
+      ],
+      "settings": {
+        "foreground": "#debc7b"
+      }
+    },
+    {
+      "scope": [
+        "string.unquoted.cmake"
+      ],
+      "settings": {
+        "foreground": "#bcbec4"
+      }
+    },
+    {
+      "scope": [
+        "support.type.targetProperty.cmake"
+      ],
+      "settings": {
+        "foreground": "#cf8e6d"
+      }
+    },
+    {
+      "scope": [
+        "support.type.targetProperty.cmake",
+        "keyword.control.conditional.cmake",
+        "keyword.control.loop.cmake"
+      ],
+      "settings": {
+        "foreground": "#cf8e6d"
+      }
+    },
+    {
+      "scope": [
+        "keyword.control",
+        "storage.type"
+      ],
+      "settings": {
+        "foreground": "#749DED"
+      }
+    },
+    {
+      "scope": "meta.function-call.arguments.python",
+      "settings": {
+        "foreground": "#CED0D6",
+        "fontStyle": ""
+      }
+    },
+    {
+      "scope": "string.quoted.single.python",
+      "settings": {
+        "foreground": "#7EC482",
+        "fontStyle": ""
+      }
+    },
+    {
+      "scope": "string.quoted.binary.single.python",
+      "settings": {
+        "foreground": "#A5C261",
+        "fontStyle": ""
+      }
+    },
+    {
+      "scope": "meta.function-call.python",
+      "settings": {
+        "foreground": "#debc7b",
+        "fontStyle": ""
+      }
+    },
+    {
+      "scope": "variable.parameter.function-call.python",
+      "settings": {
+        "foreground": "#AA4926",
+        "fontStyle": ""
+      }
+    },
+    {
+      "scope": "constant.numeric.dec.python",
+      "settings": {
+        "foreground": "#D981DE",
+        "fontStyle": ""
+      }
+    },
+    {
+      "scope": [
+        "keyword.control.directive.include.cpp",
+        "meta.preprocessor.include.cpp",
+        "keyword.control.directive.endif.cpp",
+        "keyword.control.directive.define.cpp",
+        "keyword.control.directive.conditional.ifndef.cpp",
+        "keyword.control.directive.conditional.ifdef.cpp",
+        "source.cpp"
+      ],
+      "name": "c++ include",
+      "settings": {
+        "foreground": "#b3ae60",
+        "fontStyle": ""
+      }
+    },
+    {
+      "scope": [
+        "string.quoted.other.lt-gt.include.cpp",
+        "meta.preprocessor.include.cpp",
+        "source.cpp"
+      ],
+      "name": "c++ include file",
+      "settings": {
+        "foreground": "#6aab73",
+        "fontStyle": ""
+      }
+    },
+    {
+      "scope": [
+        "entity.name.namespace.cpp",
+        "entity.name.scope-resolution.cpp",
+        "meta.body.function.definition.cpp",
+        "meta.function.definition.cpp",
+        "source.cpp"
+      ],
+      "name": "c++ namespace",
+      "settings": {
+        "foreground": "#b5b6e3",
+        "fontStyle": ""
+      }
+    },
+    {
+      "scope": [
+        "entity.name.scope-resolution.function.call.cpp",
+        "entity.name.scope-resolution.function.definition.cpp",
+        "meta.body.function.definition.cpp",
+        "meta.function.definition.cpp",
+        "source.cpp",
+        "support.type.built-in.posix-reserved.cpp",
+        "support.type.posix-reserved.cpp"
+      ],
+      "name": "c++ fmt::",
+      "settings": {
+        "foreground": "#b5b6e3",
+        "fontStyle": ""
+      }
+    },
+    {
+      "scope": [
+        "storage.type.namespace.directive.cpp",
+        "storage.type.namespace.definition.cpp",
+        "storage.type.class.cpp",
+        "storage.type.struct.cpp",
+        "storage.type.modifier.access.control.public.cpp",
+        "storage.type.modifier.access.control.private.cpp",
+        "storage.type.modifier.access.control.protected.cpp",
+        "storage.type.built-in.primitive.cpp",
+        "storage.type.primitive.cpp",
+        "meta.body.function.definition.cpp",
+        "meta.function.definition.cpp",
+        "storage.type.template.cpp",
+        "storage.type.template.argument.typename.cpp",
+        "source.cpp",
+        "keyword.control.throw.cpp",
+        "keyword.control.while.cpp",
+        "keyword.control.return.cpp",
+        "keyword.control.continue.cpp",
+        "storage.type.modifier.access.public.cpp",
+        "keyword.control.if.cpp",
+        "keyword.control.else.cpp",
+        "keyword.control.for.cpp",
+        "keyword.control.switch.cpp",
+        "keyword.control.case.cpp"
+      ],
+      "name": "c++ auto",
+      "settings": {
+        "foreground": "#cf8e6d",
+        "fontStyle": ""
+      }
+    },
+    {
+      "scope": [
+        "punctuation.separator.scope-resolution.namespace.using.cpp",
+        "punctuation.separator.namespace.access.cpp",
+        "meta.using-namespace.cpp",
+        "punctuation.separator.colon.inheritance.cpp",
+        "source.cpp"
+      ],
+      "name": "c++ ::",
+      "settings": {
+        "foreground": "#bcbec4",
+        "fontStyle": ""
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function.call.cpp",
+        "entity.name.function.cpp",
+        "meta.function.definition.body.lambda.cpp",
+        "meta.body.function.definition.cpp",
+        "meta.function.definition.cpp",
+        "source.cpp"
+      ],
+      "name": "c++ ::println",
+      "settings": {
+        "foreground": "#bcbec4",
+        "fontStyle": ""
+      }
+    },
+    {
+      "scope": [
+        "support.function.cpp",
+        "punctuation.terminator.statement.cpp",
+        "storage.modifier.reference.cpp",
+        "meta.function.definition.parameters.lambda.cpp",
+        "entity.name.type.parameter.cpp",
+        "meta.parameter.cpp",
+        "meta.assignment.cpp",
+        "entity.name.function.member.cpp",
+        "meta.body.function.definition.cpp",
+        "meta.function.definition.cpp",
+        "punctuation.separator.dot-access.cpp",
+        "keyword.other.unit.user-defined.cpp",
+        "keyword.other.suffix.literal.user-defined.integer.cpp",
+        "storage.modifier.pointer.cpp",
+        "punctuation.separator.delimiter.comma.cpp",
+        "source.cpp"
+      ],
+      "name": "c++ ",
+      "settings": {
+        "foreground": "#bcbec4",
+        "fontStyle": ""
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type.cpp",
+        "entity.name.type.parameter.cpp",
+        "storage.type.built-in.cpp",
+        "entity.name.type.template.cpp",
+        "storage.type.cpp"
+      ],
+      "name": "c++ std::string string",
+      "settings": {
+        "foreground": "#b9bcd1",
+        "fontStyle": ""
+      }
+    },
+    {
+      "scope": [
+        "punctuation.section.block.end.bracket.curly.cpp",
+        "punctuation.section.block.begin.bracket.curly.cpp",
+        "punctuation.definition.parameters.begin.lambda.cpp",
+        "punctuation.definition.parameters.end.lambda.cpp"
+      ],
+      "name": "c++ {std::string string}",
+      "settings": {
+        "foreground": "#54a857",
+        "fontStyle": ""
+      }
+    },
+    {
+      "scope": [
+        "constant.numeric.decimal.cpp",
+        "keyword.other.unit.suffix.integer.cpp",
+        "keyword.other.suffix.literal.built-in.integer.cpp",
+        "meta.function.definition.cpp",
+        "meta.body.function.definition.cpp",
+        "source.cpp"
+      ],
+      "name": "c++ 1234",
+      "settings": {
+        "foreground": "#2aacb8",
+        "fontStyle": ""
+      }
+    },
+    {
+      "scope": [
+        "punctuation.section.arguments.begin.bracket.round.function.call.cpp",
+        "punctuation.section.arguments.begin.bracket.round.function.member.cpp",
+        "punctuation.section.arguments.end.bracket.round.function.call.cpp",
+        "punctuation.section.arguments.end.bracket.round.function.member.cpp",
+        "punctuation.section.parameters.begin.bracket.round.cpp",
+        "punctuation.section.parameters.end.bracket.round.cpp",
+        "punctuation.definition.capture.begin.lambda.cpp",
+        "punctuation.definition.capture.end.lambda.cpp",
+        "punctuation.section.block.begin.bracket.curly.function.definition.cpp",
+        "punctuation.section.block.begin.bracket.curly.class.cpp",
+        "punctuation.section.block.end.bracket.curly.function.definition.cpp",
+        "punctuation.section.block.end.bracket.curly.class.cpp",
+        "punctuation.section.angle-brackets.begin.template.call.cpp",
+        "punctuation.section.angle-brackets.end.template.call.cpp",
+        "keyword.operator.comparison.cpp",
+        "punctuation.section.parameters.begin.bracket.round.special.constructor.cpp",
+        "punctuation.section.parameters.end.bracket.round.special.constructor.cpp",
+        "punctuation.section.angle-brackets.begin.template.definition.cpp",
+        "punctuation.section.angle-brackets.end.template.definition.cpp"
+      ],
+      "name": "c++ 括号",
+      "settings": {
+        "foreground": "#e8ba36",
+        "fontStyle": ""
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function.preprocessor.cpp"
+      ],
+      "name": "c++ 预处理",
+      "settings": {
+        "foreground": "#908b25",
+        "fontStyle": ""
+      }
+    },
+    {
+      "scope": [
+        "variable.other.property.cpp"
+      ],
+      "name": "c++ 成员变量",
+      "settings": {
+        "foreground": "#9373a5",
+        "fontStyle": ""
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function.definition.special.constructor.cpp",
+        "entity.name.function.constructor.cpp"
+      ],
+      "name": "c++ c成员函数",
+      "settings": {
+        "foreground": "#56a8f5",
+        "fontStyle": ""
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function.definition.special.constructor.cpp",
+        "entity.name.scope-resolution.function.call.cpp",
+        "entity.name.function.definition.special.member.destructor.cpp",
+        "entity.name.function.destructor.cpp",
+        "entity.name.function.constructor.cpp"
+      ],
+      "name": "c++ c成员函数",
+      "settings": {
+        "foreground": "#56a8f5",
+        "fontStyle": ""
+      }
+    },
+    {
+      "scope": [
+        "source.cpp invalid",
+        "source.cpp invalid.illegal",
+        "source.cpp invalid.deprecated"
+      ],
       "settings": {
         "foreground": "#f75464"
       }
     },
     {
-      "scope": ["comment", "punctuation.definition.comment"],
+      "scope": [
+        "source.cpp comment",
+        "source.cpp punctuation.definition.comment"
+      ],
       "settings": {
         "foreground": "#7a7e85"
       }
     },
     {
       "scope": [
-        "comment.block.documentation",
-        "comment.line.documentation",
-        "comment.block.javadoc",
-        "string.quoted.docstring"
+        "source.cpp comment.block.documentation",
+        "source.cpp comment.line.documentation",
+        "source.cpp comment.block.javadoc",
+        "source.cpp string.quoted.docstring"
       ],
       "settings": {
         "foreground": "#5f826b",
@@ -164,9 +487,9 @@
     },
     {
       "scope": [
-        "comment.block.documentation storage.type.class",
-        "comment.block.documentation entity.name.type",
-        "comment.block.documentation entity.name.function"
+        "source.cpp comment.block.documentation storage.type.class",
+        "source.cpp comment.block.documentation entity.name.type",
+        "source.cpp comment.block.documentation entity.name.function"
       ],
       "settings": {
         "foreground": "#abadb3"
@@ -174,8 +497,8 @@
     },
     {
       "scope": [
-        "comment.block.documentation entity.tag",
-        "comment.block.documentation punctuation.definition.tag"
+        "source.cpp comment.block.documentation entity.tag",
+        "source.cpp comment.block.documentation punctuation.definition.tag"
       ],
       "settings": {
         "foreground": "#67a37c",
@@ -184,46 +507,66 @@
     },
     {
       "scope": [
-        "comment.block.documentation markup",
-        "comment.block.documentation markup.inline.raw"
+        "source.cpp comment.block.documentation markup",
+        "source.cpp comment.block.documentation markup.inline.raw"
       ],
       "settings": {
         "foreground": "#68a67e"
       }
     },
     {
-      "scope": ["comment.todo", "keyword.other.todo", "storage.type.class.todo"],
+      "scope": [
+        "source.cpp comment.todo",
+        "source.cpp keyword.other.todo",
+        "source.cpp storage.type.class.todo"
+      ],
       "settings": {
         "foreground": "#8bb33d",
         "fontStyle": "bold italic"
       }
     },
     {
-      "scope": ["keyword", "storage", "storage.modifier"],
+      "scope": [
+        "source.cpp keyword",
+        "source.cpp storage",
+        "source.cpp storage.modifier"
+      ],
       "settings": {
         "foreground": "#cf8e6d"
       }
     },
     {
-      "scope": ["keyword.other.custom1", "keyword.other.custom.keyword1"],
+      "scope": [
+        "source.cpp keyword.other.custom1",
+        "source.cpp keyword.other.custom.keyword1"
+      ],
       "settings": {
         "foreground": "#cf8e6d"
       }
     },
     {
-      "scope": ["keyword.other.custom2", "keyword.other.custom.keyword2"],
+      "scope": [
+        "source.cpp keyword.other.custom2",
+        "source.cpp keyword.other.custom.keyword2"
+      ],
       "settings": {
         "foreground": "#c77dbb"
       }
     },
     {
-      "scope": ["keyword.other.custom3", "keyword.other.custom.keyword3"],
+      "scope": [
+        "source.cpp keyword.other.custom3",
+        "source.cpp keyword.other.custom.keyword3"
+      ],
       "settings": {
         "foreground": "#0da19e"
       }
     },
     {
-      "scope": ["keyword.other.custom4", "keyword.other.custom.keyword4"],
+      "scope": [
+        "source.cpp keyword.other.custom4",
+        "source.cpp keyword.other.custom.keyword4"
+      ],
       "settings": {
         "foreground": "#b3ae60",
         "fontStyle": "underline"
@@ -231,40 +574,38 @@
     },
     {
       "scope": [
-        "variable.other.reassigned",
-        "variable.parameter.reassigned",
-        "variable.other.readwrite"
+        "source.cpp keyword.operator",
+        "source.cpp punctuation",
+        "source.cpp meta.brace"
       ],
       "settings": {
-        "foreground": "#bcbec4",
-        "fontStyle": "underline"
+        "foreground": "#bcbec4"
       }
     },
     {
-      "scope": ["keyword.operator", "punctuation", "meta.brace"],
+      "scope": [
+        "source.cpp storage.modifier.pointer.cpp",
+        "source.cpp storage.modifier.reference.cpp"
+      ],
       "settings": {
         "foreground": "#bcbec4"
       }
     },
     {
-      "scope": ["storage.modifier.pointer.cpp", "storage.modifier.reference.cpp"],
-      "settings": {
-        "foreground": "#bcbec4"
-      }
-    },
-    {
-      "scope": ["punctuation.definition.directive.cpp"],
+      "scope": [
+        "source.cpp punctuation.definition.directive.cpp"
+      ],
       "settings": {
         "foreground": "#b3ae60"
       }
     },
     {
       "scope": [
-        "entity.other.attribute-name.pragma.preprocessor.cpp",
-        "constant.language.true.cpp",
-        "constant.language.false.cpp",
-        "constant.language.nullptr.cpp",
-        "variable.language.this.cpp"
+        "source.cpp entity.other.attribute-name.pragma.preprocessor.cpp",
+        "source.cpp constant.language.true.cpp",
+        "source.cpp constant.language.false.cpp",
+        "source.cpp constant.language.nullptr.cpp",
+        "source.cpp variable.language.this.cpp"
       ],
       "settings": {
         "foreground": "#cf8e6d",
@@ -272,55 +613,64 @@
       }
     },
     {
-      "scope": ["source.cpp string.quoted punctuation.definition.string"],
+      "scope": [
+        "source.cpp string.quoted punctuation.definition.string"
+      ],
       "settings": {
         "foreground": "#6aab73"
       }
     },
     {
       "scope": [
-        "keyword.operator.word",
-        "keyword.control",
-        "keyword.control.flow",
-        "keyword.control.conditional",
-        "keyword.control.loop",
-        "keyword.control.exception"
+        "source.cpp keyword.operator.word",
+        "source.cpp keyword.control",
+        "source.cpp keyword.control.flow",
+        "source.cpp keyword.control.conditional",
+        "source.cpp keyword.control.loop",
+        "source.cpp keyword.control.exception"
       ],
       "settings": {
         "foreground": "#cf8e6d"
       }
     },
     {
-      "scope": ["string", "string.quoted", "string.template"],
+      "scope": [
+        "source.cpp string",
+        "source.cpp string.quoted",
+        "source.cpp string.template"
+      ],
       "settings": {
         "foreground": "#6aab73"
       }
     },
     {
       "scope": [
-        "constant.character.escape",
-        "constant.character.escape.invalid",
-        "constant.character.escape.unicode",
-        "string constant.character.escape",
-        "invalid.illegal.escape"
+        "source.cpp constant.character.escape",
+        "source.cpp constant.character.escape.invalid",
+        "source.cpp constant.character.escape.unicode",
+        "source.cpp string constant.character.escape",
+        "source.cpp invalid.illegal.escape"
       ],
       "settings": {
         "foreground": "#cf8e6d"
       }
     },
     {
-      "scope": ["constant.numeric", "number"],
+      "scope": [
+        "source.cpp constant.numeric",
+        "source.cpp number"
+      ],
       "settings": {
         "foreground": "#2aacb8"
       }
     },
     {
       "scope": [
-        "constant",
-        "constant.language",
-        "constant.character",
-        "variable.other.constant",
-        "variable.other.enummember"
+        "source.cpp constant",
+        "source.cpp constant.language",
+        "source.cpp constant.character",
+        "source.cpp variable.other.constant",
+        "source.cpp variable.other.enummember"
       ],
       "settings": {
         "foreground": "#c77dbb",
@@ -328,19 +678,22 @@
       }
     },
     {
-      "scope": ["entity.name.function", "entity.name.function.definition"],
+      "scope": [
+        "source.cpp entity.name.function",
+        "source.cpp entity.name.function.definition"
+      ],
       "settings": {
         "foreground": "#56a8f5"
       }
     },
     {
       "scope": [
-        "entity.name.function.call",
-        "entity.name.function.call.cpp",
-        "entity.name.function.call.initializer.cpp",
-        "meta.function-call",
-        "meta.function-call.generic",
-        "support.function"
+        "source.cpp entity.name.function.call",
+        "source.cpp entity.name.function.call.cpp",
+        "source.cpp entity.name.function.call.initializer.cpp",
+        "source.cpp meta.function-call",
+        "source.cpp meta.function-call.generic",
+        "source.cpp support.function"
       ],
       "settings": {
         "foreground": "#bcbec4"
@@ -348,11 +701,11 @@
     },
     {
       "scope": [
-        "entity.name.function.member",
-        "entity.name.function.method",
-        "entity.name.function.constructor",
-        "entity.name.function.destructor",
-        "entity.name.function.call.member"
+        "source.cpp entity.name.function.member",
+        "source.cpp entity.name.function.method",
+        "source.cpp entity.name.function.constructor",
+        "source.cpp entity.name.function.destructor",
+        "source.cpp entity.name.function.call.member"
       ],
       "settings": {
         "foreground": "#57aaf7"
@@ -360,9 +713,9 @@
     },
     {
       "scope": [
-        "entity.name.function.static",
-        "entity.name.function.static.member",
-        "entity.name.function.static.call"
+        "source.cpp entity.name.function.static",
+        "source.cpp entity.name.function.static.member",
+        "source.cpp entity.name.function.static.call"
       ],
       "settings": {
         "foreground": "#57aaf7",
@@ -371,12 +724,12 @@
     },
     {
       "scope": [
-        "entity.name.type",
-        "entity.name.class",
-        "entity.name.struct",
-        "entity.name.enum",
-        "entity.name.interface",
-        "support.type"
+        "source.cpp entity.name.type",
+        "source.cpp entity.name.class",
+        "source.cpp entity.name.struct",
+        "source.cpp entity.name.enum",
+        "source.cpp entity.name.interface",
+        "source.cpp support.type"
       ],
       "settings": {
         "foreground": "#bcbec4"
@@ -384,26 +737,18 @@
     },
     {
       "scope": [
-        "entity.name.type.parameter",
-        "entity.name.type.type-parameter",
-        "support.type.type-parameter"
+        "source.cpp entity.name.type.parameter",
+        "source.cpp entity.name.type.type-parameter",
+        "source.cpp support.type.type-parameter"
       ],
       "settings": {
         "foreground": "#16baac"
       }
     },
     {
-      "scope": ["entity.name.namespace", "entity.name.scope-resolution"],
-      "settings": {
-        "foreground": "#bcbec4"
-      }
-    },
-    {
       "scope": [
-        "variable",
-        "variable.other",
-        "variable.parameter",
-        "variable.language"
+        "source.cpp entity.name.namespace",
+        "source.cpp entity.name.scope-resolution"
       ],
       "settings": {
         "foreground": "#bcbec4"
@@ -411,11 +756,22 @@
     },
     {
       "scope": [
-        "variable.other.property",
-        "variable.other.object",
-        "variable.other.member",
-        "variable.other.field",
-        "support.variable.property"
+        "source.cpp variable",
+        "source.cpp variable.other",
+        "source.cpp variable.parameter",
+        "source.cpp variable.language"
+      ],
+      "settings": {
+        "foreground": "#bcbec4"
+      }
+    },
+    {
+      "scope": [
+        "source.cpp variable.other.property",
+        "source.cpp variable.other.object",
+        "source.cpp variable.other.member",
+        "source.cpp variable.other.field",
+        "source.cpp support.variable.property"
       ],
       "settings": {
         "foreground": "#c77dbb"
@@ -423,9 +779,9 @@
     },
     {
       "scope": [
-        "variable.other.static",
-        "variable.other.constant.static",
-        "variable.other.property.static"
+        "source.cpp variable.other.static",
+        "source.cpp variable.other.constant.static",
+        "source.cpp variable.other.property.static"
       ],
       "settings": {
         "foreground": "#c77dbb",
@@ -434,11 +790,11 @@
     },
     {
       "scope": [
-        "entity.name.function.preprocessor",
-        "meta.preprocessor",
-        "keyword.control.directive",
-        "keyword.control.directive.define.cpp",
-        "keyword.control.directive.include.cpp"
+        "source.cpp entity.name.function.preprocessor",
+        "source.cpp meta.preprocessor",
+        "source.cpp keyword.control.directive",
+        "source.cpp keyword.control.directive.define.cpp",
+        "source.cpp keyword.control.directive.include.cpp"
       ],
       "settings": {
         "foreground": "#b3ae60"
@@ -446,9 +802,9 @@
     },
     {
       "scope": [
-        "entity.name.function.preprocessor.cpp",
-        "entity.name.function.macro",
-        "entity.name.macro"
+        "source.cpp entity.name.function.preprocessor.cpp",
+        "source.cpp entity.name.function.macro",
+        "source.cpp entity.name.macro"
       ],
       "settings": {
         "foreground": "#b3ae60"
@@ -456,9 +812,9 @@
     },
     {
       "scope": [
-        "entity.name.function.preprocessor.cpp",
-        "entity.name.function.macro.cpp",
-        "entity.name.macro.cpp"
+        "source.cpp entity.name.function.preprocessor.cpp",
+        "source.cpp entity.name.function.macro.cpp",
+        "source.cpp entity.name.macro.cpp"
       ],
       "settings": {
         "foreground": "#908b25"
@@ -466,9 +822,9 @@
     },
     {
       "scope": [
-        "variable.other.readwrite.cpp",
-        "variable.other.reassigned.cpp",
-        "variable.parameter.reassigned.cpp"
+        "source.cpp variable.other.readwrite.cpp",
+        "source.cpp variable.other.reassigned.cpp",
+        "source.cpp variable.parameter.reassigned.cpp"
       ],
       "settings": {
         "foreground": "#bcbec4",
@@ -476,32 +832,36 @@
       }
     },
     {
-      "scope": ["entity.name.function.member.cpp"],
+      "scope": [
+        "source.cpp entity.name.function.member.cpp"
+      ],
       "settings": {
         "foreground": "#bcbec4"
       }
     },
     {
       "scope": [
-        "entity.name.type.class.cpp",
-        "entity.name.type.struct.cpp",
-        "entity.name.type.union.cpp",
-        "entity.name.type.enum.cpp"
+        "source.cpp entity.name.type.class.cpp",
+        "source.cpp entity.name.type.struct.cpp",
+        "source.cpp entity.name.type.union.cpp",
+        "source.cpp entity.name.type.enum.cpp"
       ],
       "settings": {
         "foreground": "#b5b6e3"
       }
     },
     {
-      "scope": ["entity.name.type.alias.cpp"],
+      "scope": [
+        "source.cpp entity.name.type.alias.cpp"
+      ],
       "settings": {
         "foreground": "#b9bcd1"
       }
     },
     {
       "scope": [
-        "entity.name.type.constructor.cpp",
-        "entity.name.type.destructor.cpp"
+        "source.cpp entity.name.type.constructor.cpp",
+        "source.cpp entity.name.type.destructor.cpp"
       ],
       "settings": {
         "foreground": "#56a8f5"
@@ -509,24 +869,26 @@
     },
     {
       "scope": [
-        "variable.other.property.cpp",
-        "variable.other.object.property.cpp"
+        "source.cpp variable.other.property.cpp",
+        "source.cpp variable.other.object.property.cpp"
       ],
       "settings": {
         "foreground": "#9373a5"
       }
     },
     {
-      "scope": ["meta.annotation", "entity.name.annotation", "meta.decorator"],
+      "scope": [
+        "source.cpp meta.annotation",
+        "source.cpp entity.name.annotation",
+        "source.cpp meta.decorator"
+      ],
       "settings": {
         "foreground": "#b3ae60"
       }
     },
     {
       "scope": [
-        "entity.name.label",
-        "entity.name.label.kotlin",
-        "keyword.control.label.kotlin"
+        "source.cpp entity.name.label"
       ],
       "settings": {
         "foreground": "#32b8af"
@@ -534,9 +896,7 @@
     },
     {
       "scope": [
-        "variable.parameter.named",
-        "variable.parameter.named.kotlin",
-        "meta.named-argument.kotlin"
+        "source.cpp variable.parameter.named"
       ],
       "settings": {
         "foreground": "#56c1d6"
@@ -544,19 +904,7 @@
     },
     {
       "scope": [
-        "entity.name.function.call.rust",
-        "entity.name.function.rust",
-        "support.function.rust"
-      ],
-      "settings": {
-        "foreground": "#56a8f5"
-      }
-    },
-    {
-      "scope": [
-        "entity.name.function.trait",
-        "entity.name.function.trait.rust",
-        "entity.name.function.method.trait.rust"
+        "source.cpp entity.name.function.trait"
       ],
       "settings": {
         "foreground": "#56a8f5",
@@ -565,8 +913,8 @@
     },
     {
       "scope": [
-        "variable.parameter.implicit",
-        "variable.parameter.anonymous"
+        "source.cpp variable.parameter.implicit",
+        "source.cpp variable.parameter.anonymous"
       ],
       "settings": {
         "foreground": "#c77dbb",
@@ -575,10 +923,8 @@
     },
     {
       "scope": [
-        "variable.other.global.js",
-        "variable.other.global.ts",
-        "variable.other.global.javascript",
-        "variable.other.global.typescript"
+        "source.cpp variable.other.global.js",
+        "source.cpp variable.other.global.ts"
       ],
       "settings": {
         "foreground": "#c77dba",
@@ -586,22 +932,19 @@
       }
     },
     {
-      "scope": ["entity.name.function.jsx", "entity.name.function.tsx"],
-      "settings": {
-        "foreground": "#9c9cff"
-      }
-    },
-    {
-      "scope": ["string.regexp", "constant.regexp"],
+      "scope": [
+        "source.cpp string.regexp",
+        "source.cpp constant.regexp"
+      ],
       "settings": {
         "foreground": "#42c3d4"
       }
     },
     {
       "scope": [
-        "constant.character-class.regexp",
-        "constant.other.character-class.regexp",
-        "constant.character.set.regexp"
+        "source.cpp constant.character-class.regexp",
+        "source.cpp constant.other.character-class.regexp",
+        "source.cpp constant.character.set.regexp"
       ],
       "settings": {
         "foreground": "#b2ae60",
@@ -609,15 +952,9 @@
       }
     },
     {
-      "scope": ["keyword.operator.quantifier.regexp", "keyword.control.anchor.regexp"],
-      "settings": {
-        "foreground": "#cf8e6d"
-      }
-    },
-    {
       "scope": [
-        "constant.character.escape.regexp",
-        "constant.other.character-class.escape.regexp"
+        "source.cpp keyword.operator.quantifier.regexp",
+        "source.cpp keyword.control.anchor.regexp"
       ],
       "settings": {
         "foreground": "#cf8e6d"
@@ -625,8 +962,17 @@
     },
     {
       "scope": [
-        "constant.character.escape.redundant.regexp",
-        "constant.other.escape.redundant.regexp"
+        "source.cpp constant.character.escape.regexp",
+        "source.cpp constant.other.character-class.escape.regexp"
+      ],
+      "settings": {
+        "foreground": "#cf8e6d"
+      }
+    },
+    {
+      "scope": [
+        "source.cpp constant.character.escape.redundant.regexp",
+        "source.cpp constant.other.escape.redundant.regexp"
       ],
       "settings": {
         "foreground": "#6f7587",
@@ -634,16 +980,16 @@
       }
     },
     {
-      "scope": ["entity.name.tag"],
+      "scope": [
+        "source.cpp entity.name.tag"
+      ],
       "settings": {
         "foreground": "#bcbec4"
       }
     },
     {
       "scope": [
-        "entity.name.tag.html",
-        "entity.name.tag.xml",
-        "meta.tag entity.name.tag"
+        "source.cpp meta.tag entity.name.tag"
       ],
       "settings": {
         "foreground": "#d5b778"
@@ -651,61 +997,52 @@
     },
     {
       "scope": [
-        "entity.name.tag.custom",
-        "meta.tag.custom entity.name.tag.html",
-        "entity.name.tag.custom.html",
-        "entity.name.tag.custom.xml",
-        "entity.name.tag.custom-tag"
+        "source.cpp entity.name.tag.custom",
+        "source.cpp entity.name.tag.custom-tag"
       ],
       "settings": {
         "foreground": "#2fbaa3"
       }
     },
     {
-      "scope": ["entity.other.attribute-name", "support.type.property-name.css"],
+      "scope": [
+        "source.cpp entity.other.attribute-name"
+      ],
       "settings": {
         "foreground": "#bcbec4"
       }
     },
     {
-      "scope": ["string.quoted.attribute", "entity.other.attribute-value"],
+      "scope": [
+        "source.cpp string.quoted.attribute",
+        "source.cpp entity.other.attribute-value"
+      ],
       "settings": {
         "foreground": "#6aab73"
       }
     },
     {
-      "scope": ["constant.character.entity", "constant.character.entity.html"],
+      "scope": [
+        "source.cpp constant.character.entity"
+      ],
       "settings": {
         "foreground": "#56a8f5"
       }
     },
     {
-      "scope": ["entity.name.tag.doctype", "meta.tag.sgml"],
+      "scope": [
+        "source.cpp entity.name.tag.doctype",
+        "source.cpp meta.tag.sgml"
+      ],
       "settings": {
         "foreground": "#d5b778"
       }
     },
     {
-      "scope": ["support.constant.property-value.css"],
-      "settings": {
-        "foreground": "#56a8f5"
-      }
-    },
-    {
-      "scope": ["keyword.other.important.css", "support.constant.property-value.important.css"],
-      "settings": {
-        "foreground": "#cf8e6d",
-        "fontStyle": "bold"
-      }
-    },
-    {
-      "scope": ["support.constant.property-value.url.css", "string.url.css"],
-      "settings": {
-        "foreground": "#5c92ff"
-      }
-    },
-    {
-      "scope": ["keyword.other.directive.jsp", "entity.name.tag.directive.jsp"],
+      "scope": [
+        "source.cpp keyword.other.directive.jsp",
+        "source.cpp entity.name.tag.directive.jsp"
+      ],
       "settings": {
         "foreground": "#cf8e6d",
         "fontStyle": "bold"
@@ -713,9 +1050,9 @@
     },
     {
       "scope": [
-        "markup.raw",
-        "markup.inline.raw",
-        "markup.fenced_code.block"
+        "source.cpp markup.raw",
+        "source.cpp markup.inline.raw",
+        "source.cpp markup.fenced_code.block"
       ],
       "settings": {
         "foreground": "#ced0d6"
@@ -723,22 +1060,29 @@
     },
     {
       "scope": [
-        "variable.parameter.gherkin",
-        "entity.name.variable.parameter.gherkin"
+        "source.cpp variable.parameter.gherkin",
+        "source.cpp entity.name.variable.parameter.gherkin"
       ],
       "settings": {
         "foreground": "#5c92ff"
       }
     },
     {
-      "scope": ["keyword.other.property", "variable.other.key", "entity.name.section"],
+      "scope": [
+        "source.cpp keyword.other.property",
+        "source.cpp variable.other.key",
+        "source.cpp entity.name.section"
+      ],
       "settings": {
         "foreground": "#cf8e6d",
         "fontStyle": "underline"
       }
     },
     {
-      "scope": ["markup.underline.link", "markup.underline.link.markdown", "string.other.link"],
+      "scope": [
+        "source.cpp markup.underline.link",
+        "source.cpp string.other.link"
+      ],
       "settings": {
         "foreground": "#56a8f5",
         "fontStyle": "underline"

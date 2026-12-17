@@ -38,10 +38,7 @@ test('C++ readonly local variables are plain, unlike global constants', () => {
     italic: true,
     underline: false,
   });
-  assert.deepEqual(resolveStyle('variable', ['readonly', 'functionScope'], 'c'), {
-    foreground: '#c77dbb',
-    italic: true,
-  });
+  assert.deepEqual(resolveStyle('variable', ['readonly', 'functionScope'], 'c'), {});
 });
 
 test('C++ static members and methods do not inherit generic italic styling', () => {
@@ -66,9 +63,19 @@ test('C++ local variables and parameters do not inherit reassignment underlines'
       foreground: '#bcbec4',
       underline: false,
     });
-    assert.deepEqual(resolveStyle(type, ['modification'], 'c'), {
-      foreground: '#bcbec4',
-      underline: true,
-    });
+    assert.deepEqual(resolveStyle(type, ['modification'], 'c'), {});
   }
+});
+
+test('CMake and Python keep their language-specific highlighting', () => {
+  const cmakeFunction = theme.tokenColors.find(rule =>
+    rule.scope.includes('support.function.cmake') &&
+    rule.scope.includes('entity.name.function.cmake')
+  );
+  assert.equal(cmakeFunction.settings.foreground, '#debc7b');
+  assert.equal(theme.tokenColors.some(rule =>
+    rule.scope.includes('variable.other.readwrite')
+  ), false);
+  assert.equal(theme.semanticTokenColors['function.declaration:python'].toLowerCase(), '#debc7b');
+  assert.equal(theme.semanticTokenColors['parameter:python'].toLowerCase(), '#b189f5');
 });
