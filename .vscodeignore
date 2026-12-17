@@ -5,5 +5,6 @@ vsc-extension-quickstart.md
 ./CHANGELOG.md
 .hostory
 .test
+tests/**
 .gitattributes
 

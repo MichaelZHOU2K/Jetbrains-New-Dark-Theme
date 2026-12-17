@@ -2,7 +2,7 @@
 
 ## CAUTION
 
-This is not a fully test theme. By now it's only pass through python syntax support. If you have any questions or advices when coding other language with this theme. Please tell [me](https://github.com/Michaelzhouisnotwhite/Jetbrains-New-Dark-Theme/issues)!
+This is not a fully test theme. By now it's only pass through python syntax support. If you have any questions or advices when coding other language with this theme. Please tell [me](https://github.com/MichaelZHOU2K/Jetbrains-New-Dark-Theme/issues)!
 
 ## Description
 
@@ -30,6 +30,14 @@ This is not a fully test theme. By now it's only pass through python syntax supp
 ## Installation
 
 Install from marketplace <https://marketplace.visualstudio.com/items?itemName=MichaelZhou.jetbrains-new-dark-theme>
+
+### C++ syntax colors
+
+For the closest match to CLion's Islands Dark scheme, enable semantic
+highlighting and a C++ language extension such as clangd. Syntax colors depend
+on the language server's symbol classification and may differ for unresolved
+code or when semantic highlighting is unavailable. clangd classifies local
+`const` and `constexpr` variables alike, so both use the local variable color.
 
 ### Install Jetbrains Mono
 
@@ -72,5 +80,5 @@ Screenshot of python -->
 
 **Enjoy!**
 
-If you have any suggestions, create an issue on [Jetbrains-New-Dark-Theme.issues](https://github.com/Michaelzhouisnotwhite/Jetbrains-New-Dark-Theme/issues)
+If you have any suggestions, create an issue on [Jetbrains-New-Dark-Theme.issues](https://github.com/MichaelZHOU2K/Jetbrains-New-Dark-Theme/issues)
 

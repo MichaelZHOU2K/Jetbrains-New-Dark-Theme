@@ -26,6 +26,12 @@
     "type": "#bcbec4",
     "class": "#bcbec4",
     "interface": "#bcbec4",
+    "type:cpp": "#b9bcd1",
+    "class:cpp": "#b5b6e3",
+    "struct:cpp": "#b5b6e3",
+    "enum:cpp": "#b5b6e3",
+    "class.constructorOrDestructor.declaration:cpp": "#56a8f5",
+    "class.constructorOrDestructor.definition:cpp": "#56a8f5",
     "typeParameter": "#16baac",
     "function": "#bcbec4",
     "function.declaration": "#56a8f5",
@@ -33,20 +39,51 @@
       "foreground": "#57aaf7",
       "italic": true
     },
+    "function:cpp": "#bcbec4",
+    "function.defaultLibrary:cpp": "#bcbec4",
+    "function.static:cpp": {
+      "foreground": "#bcbec4",
+      "italic": false
+    },
+    "function.declaration:cpp": "#56a8f5",
+    "function.definition:cpp": "#56a8f5",
+    "function.declaration.defaultLibrary:cpp": "#56a8f5",
+    "function.definition.defaultLibrary:cpp": "#56a8f5",
     "method": "#57aaf7",
     "method.declaration": "#57aaf7",
     "method.static": {
       "foreground": "#57aaf7",
       "italic": true
     },
+    "method:cpp": "#bcbec4",
+    "method.static:cpp": {
+      "foreground": "#bcbec4",
+      "italic": false
+    },
+    "method.declaration:cpp": "#56a8f5",
+    "method.definition:cpp": "#56a8f5",
+    "method.static.declaration:cpp": "#56a8f5",
+    "method.static.definition:cpp": "#56a8f5",
     "variable": "#bcbec4",
+    "variable:cpp": {
+      "foreground": "#bcbec4",
+      "underline": false
+    },
     "variable.readonly": {
       "foreground": "#c77dbb",
       "italic": true
     },
+    "variable.readonly.functionScope:cpp": {
+      "foreground": "#bcbec4",
+      "italic": false
+    },
     "variable.modification": {
       "foreground": "#bcbec4",
       "underline": true
+    },
+    "variable.modification:cpp": {
+      "foreground": "#bcbec4",
+      "underline": false
     },
     "variable.mutable:kotlin": {
       "foreground": "#bcbec4",
@@ -56,18 +93,31 @@
       "foreground": "#c77dbb",
       "italic": true
     },
+    "variable.static.classScope:cpp": {
+      "foreground": "#9373a5",
+      "italic": false
+    },
     "property": "#c77dbb",
+    "property:cpp": "#9373a5",
     "parameter": "#bcbec4",
+    "parameter:cpp": {
+      "foreground": "#bcbec4",
+      "underline": false
+    },
     "parameter.modification": {
       "foreground": "#bcbec4",
       "underline": true
+    },
+    "parameter.modification:cpp": {
+      "foreground": "#bcbec4",
+      "underline": false
     },
     "enumMember": {
       "foreground": "#c77dbb",
       "italic": true
     },
     "macro": "#b3ae60",
-    "macro:cpp": "#b3ae60",
+    "macro:cpp": "#908b25",
     "decorator": "#b3ae60",
     "label": "#32b8af",
     "function:rust": "#56a8f5",
@@ -197,6 +247,37 @@
       }
     },
     {
+      "scope": ["storage.modifier.pointer.cpp", "storage.modifier.reference.cpp"],
+      "settings": {
+        "foreground": "#bcbec4"
+      }
+    },
+    {
+      "scope": ["punctuation.definition.directive.cpp"],
+      "settings": {
+        "foreground": "#b3ae60"
+      }
+    },
+    {
+      "scope": [
+        "entity.other.attribute-name.pragma.preprocessor.cpp",
+        "constant.language.true.cpp",
+        "constant.language.false.cpp",
+        "constant.language.nullptr.cpp",
+        "variable.language.this.cpp"
+      ],
+      "settings": {
+        "foreground": "#cf8e6d",
+        "fontStyle": ""
+      }
+    },
+    {
+      "scope": ["source.cpp string.quoted punctuation.definition.string"],
+      "settings": {
+        "foreground": "#6aab73"
+      }
+    },
+    {
       "scope": [
         "keyword.operator.word",
         "keyword.control",
@@ -255,6 +336,8 @@
     {
       "scope": [
         "entity.name.function.call",
+        "entity.name.function.call.cpp",
+        "entity.name.function.call.initializer.cpp",
         "meta.function-call",
         "meta.function-call.generic",
         "support.function"
@@ -369,6 +452,68 @@
       ],
       "settings": {
         "foreground": "#b3ae60"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function.preprocessor.cpp",
+        "entity.name.function.macro.cpp",
+        "entity.name.macro.cpp"
+      ],
+      "settings": {
+        "foreground": "#908b25"
+      }
+    },
+    {
+      "scope": [
+        "variable.other.readwrite.cpp",
+        "variable.other.reassigned.cpp",
+        "variable.parameter.reassigned.cpp"
+      ],
+      "settings": {
+        "foreground": "#bcbec4",
+        "fontStyle": ""
+      }
+    },
+    {
+      "scope": ["entity.name.function.member.cpp"],
+      "settings": {
+        "foreground": "#bcbec4"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type.class.cpp",
+        "entity.name.type.struct.cpp",
+        "entity.name.type.union.cpp",
+        "entity.name.type.enum.cpp"
+      ],
+      "settings": {
+        "foreground": "#b5b6e3"
+      }
+    },
+    {
+      "scope": ["entity.name.type.alias.cpp"],
+      "settings": {
+        "foreground": "#b9bcd1"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type.constructor.cpp",
+        "entity.name.type.destructor.cpp"
+      ],
+      "settings": {
+        "foreground": "#56a8f5"
+      }
+    },
+    {
+      "scope": [
+        "variable.other.property.cpp",
+        "variable.other.object.property.cpp"
+      ],
+      "settings": {
+        "foreground": "#9373a5"
       }
     },
     {
